@@ -1,7 +1,7 @@
 ---
 title: AI Radar
 summary: 매일 아침 9시 30분, AI 회사·기술 블로그·커뮤니티·뉴스에 올라온 새 글을 흐름별로 묶어 한 화면에 보여 주는 개인 페이지. 제목을 누르면 원문으로 가요.
-status: active
+status: done
 startedAt: 2026-10-14
 ---
 
