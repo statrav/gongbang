@@ -1,6 +1,5 @@
 ---
-title: wedding-pick
-note: 가제
+title: wedding-ppick
 summary: 웨딩 촬영 사진 수천 장을 둘이 각자 폰으로 평가하고, 두 사람의 평가를 합쳐서 스튜디오에 보낼 사진을 정해진 규칙대로 골라 주는 웹 앱.
 status: done
 startedAt: 2026-11-11
